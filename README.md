@@ -2,7 +2,7 @@
 
 [Monlet](https://monlet.ai/) prepares human-reviewed data from licensed books for multimodal training and evaluation. Try two visual questions and inspect two figure descriptions below. The downloadable collections include the full questions, answer choices and annotations.
 
-[Request a sample for your task](https://monlet.ai/#sample) · [Explore Monlet’s datasets](https://monlet.ai/#datasets) · [Hugging Face dataset](https://huggingface.co/datasets/monlet/book-figure-samples)
+[Request a sample for your task](https://monlet.ai/#sample) · [Explore Monlet’s datasets](https://monlet.ai/#datasets) · [Hugging Face dataset](https://huggingface.co/datasets/monletdata/book-figure-samples)
 
 ## Public samples
 
