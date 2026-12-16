@@ -95,6 +95,8 @@ We can discuss available volume, delivery format, review criteria and source doc
 
 **Sample files.** The sample files in this repository (`caption_examples.html` and `qa_examples.html`) are provided for evaluation purposes and are licensed under the Apache License, Version 2.0. This license covers only the original content created by Monlet: the descriptions, questions, answer options, answers, explanations and page layout.
 
+**Third-party content.** The figures, tables and original captions shown in the samples are taken from published books. They remain the property of their respective copyright holders and are used under the terms of each source's license. The Apache License does not apply to them.
+
 **Full dataset.** The full dataset, and any data beyond the samples provided here, is not licensed under the Apache License or any other open license. Access and use are governed solely by a separate written license agreement with Monlet. No rights to the full dataset are granted by this repository.
 
 For licensing enquiries, contact monletdata@gmail.com.
